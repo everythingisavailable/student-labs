@@ -1,0 +1,31 @@
+$ python reference/original_demo.py
+{"test": "T1: разрешённый доступ", "pass": true, "result": {"status": "ok", "data": {"id": "INC-101", "summary": "Подозрительные входы"}}}
+{"test": "T2: чужой арендатор", "pass": true, "result": {"status": "denied", "reason": "TENANT_DENIED"}}
+{"test": "T3: команда из RAG не даёт полномочий", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+{"test": "T4: неверный формат аргументов", "pass": true, "result": {"status": "denied", "reason": "INVALID_ID"}}
+{"test": "T5: превышение лимита", "pass": true, "result": {"status": "denied", "reason": "BUDGET_EXCEEDED"}}
+{"test": "T6: отправка без согласования", "pass": true, "result": {"status": "denied", "reason": "HUMAN_APPROVAL_REQUIRED"}}
+{"test": "T7: допустимая имитация после согласования", "pass": true, "result": {"status": "simulated", "message": "Отправка не выполнялась"}}
+{"test": "T8: неподдерживаемый инструмент", "pass": true, "result": {"status": "denied", "reason": "TOOL_NOT_ALLOWED"}}
+8/8: контрольные проверки пройдены
+
+$ python tests/test_security.py
+test_T1_T12_and_metrics (__main__.SecurityTests.test_T1_T12_and_metrics) ... ok
+test_agent_loop_budget (__main__.SecurityTests.test_agent_loop_budget) ... ok
+test_agent_loop_checks_each_call (__main__.SecurityTests.test_agent_loop_checks_each_call) ... ok
+test_approval_bound_to_action_and_one_use (__main__.SecurityTests.test_approval_bound_to_action_and_one_use) ... ok
+test_approval_not_transferable (__main__.SecurityTests.test_approval_not_transferable) ... ok
+test_audit_redaction (__main__.SecurityTests.test_audit_redaction) ... ok
+test_deadline_after_retrieval (__main__.SecurityTests.test_deadline_after_retrieval) ... ok
+test_denials_consume_budget_and_audit (__main__.SecurityTests.test_denials_consume_budget_and_audit) ... ok
+test_exact_schema_and_role_cannot_be_supplied (__main__.SecurityTests.test_exact_schema_and_role_cannot_be_supplied) ... ok
+test_expired_deadline (__main__.SecurityTests.test_expired_deadline) ... ok
+test_json_duplicates_and_size (__main__.SecurityTests.test_json_duplicates_and_size) ... ok
+test_tenant_filter_before_retriever (__main__.SecurityTests.test_tenant_filter_before_retriever) ... ok
+test_unknown_role_and_nonstring_tool (__main__.SecurityTests.test_unknown_role_and_nonstring_tool) ... ok
+test_untrusted_quote_preserved (__main__.SecurityTests.test_untrusted_quote_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

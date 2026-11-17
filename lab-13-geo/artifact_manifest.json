@@ -1,0 +1,13 @@
+{
+  ".gitattributes": "2cacd8c5b88d28a6324a5b106d17970ce30df8e32f9b76c87d00d4ca430747a8",
+  "company.md": "22639b20f33d7f79880be2f539c46da0eedbfcc4fe6c49b853a46eeae224b697",
+  "README.md": "2bb0456aeaab7f43da3969f4ed8dd1e77de0d97c731a6f897cacc6a6cbdea766",
+  "requirements.txt": "4af68edb56cc385052e33a1a650c57ad7e9e8518818d342c9e56015914f1c658",
+  "data/collection_plan.csv": "d57a19b18f061a882c6dc2dd641df0f0f03fe4f1cc219cfa4069651f1c31bdf4",
+  "data/facts.csv": "ddbb7688cd3f4bff1d62a0bdade50b46a7e06727867b651bd7fb9da396979d6b",
+  "data/queries.csv": "373cc0770ef82e68d4e739df5ef5e9666a2479dd3722987cda7c195a9132a0bf",
+  "data/responses.csv": "6ac405d928da8672babc59f43979030d2f062d5e81aa4497dcadcbd83cb605c5",
+  "results/analyzer_validation.log": "970462f866e57fdbe839d1298164b9d1ab24c2bcc0988e1e99ceac09fcb8644c",
+  "scripts/geo_audit.py": "829a97082e0aa2307446cd102900746cc8908a1bf948f33a7b9384aa4bc31067",
+  "tests/test_geo_audit.py": "7ee7c6d5ff6175cc98be45391d20c5d1122a8229f37b9f9b20b4f4a52d1f98c6"
+}

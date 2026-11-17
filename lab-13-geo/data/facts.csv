@@ -1,0 +1,11 @@
+fact_id,claim,source_url,access_date,evidence_paraphrase,status
+F01,Диадок предназначен для электронного документооборота с контрагентами.,https://kontur.ru/diadoc,2026-11-17,Описание назначения продукта.,confirmed_on_official_page
+F02,Официальная страница заявляет бесплатные входящие документы.,https://kontur.ru/diadoc,2026-11-17,Условие входящих отдельно от исходящих.,confirmed_on_official_page
+F03,Предлагается веб-версия сервиса.,https://kontur.ru/diadoc,2026-11-17,Раздел способов работы.,confirmed_on_official_page
+F04,"Заявлена интеграция с 1С, SAP, Oracle и MS Dynamics.",https://kontur.ru/diadoc,2026-11-17,Раздел интеграции.,confirmed_on_official_page
+F05,Предусмотрена интеграция через API.,https://kontur.ru/diadoc,2026-11-17,Описание интеграции и API.,confirmed_on_official_page
+F06,Роуминг предназначен для обмена с клиентами других операторов.,https://kontur.ru/diadoc,2026-11-17,Описание роуминга; не утверждается доступность со всеми операторами.,confirmed_on_official_page
+F07,На странице указан пробный доступ: первые 25 документов на месяц.,https://kontur.ru/diadoc,2026-11-17,Публичное предложение на дату проверки; условия могут измениться.,confirmed_on_official_page
+F08,На странице заявлена поддержка 24/7.,https://kontur.ru/diadoc,2026-11-17,Раздел возможностей.,confirmed_on_official_page
+F09,"Инструкция описывает вход по логину, сертификату, телефону или ссылке.",https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-11-17,Способы входа в описании инструкции.,confirmed_on_official_page
+F10,Для входа сотрудника по ЭП физлица требуется одобрение администратора организации.,https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-11-17,Раздел «Сотрудник»: заявка и открытие доступа.,confirmed_on_official_page

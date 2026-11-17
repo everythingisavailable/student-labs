@@ -1,0 +1,12 @@
+test_all_unavailable (__main__.AuditTests.test_all_unavailable) ... ok
+test_duplicate (__main__.AuditTests.test_duplicate) ... ok
+test_empty_dataset_is_not_zero_percent (__main__.AuditTests.test_empty_dataset_is_not_zero_percent) ... ok
+test_example_two_totals (__main__.AuditTests.test_example_two_totals) ... ok
+test_missing_query_id (__main__.AuditTests.test_missing_query_id) ... ok
+test_repeat_is_separate (__main__.AuditTests.test_repeat_is_separate) ... ok
+test_unavailable_denominator (__main__.AuditTests.test_unavailable_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.054s
+
+OK
