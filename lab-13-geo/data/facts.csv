@@ -1,11 +1,24 @@
 fact_id,claim,source_url,access_date,evidence_paraphrase,status
-F01,Диадок предназначен для электронного документооборота с контрагентами.,https://kontur.ru/diadoc,2026-11-17,Описание назначения продукта.,confirmed_on_official_page
-F02,Официальная страница заявляет бесплатные входящие документы.,https://kontur.ru/diadoc,2026-11-17,Условие входящих отдельно от исходящих.,confirmed_on_official_page
-F03,Предлагается веб-версия сервиса.,https://kontur.ru/diadoc,2026-11-17,Раздел способов работы.,confirmed_on_official_page
-F04,"Заявлена интеграция с 1С, SAP, Oracle и MS Dynamics.",https://kontur.ru/diadoc,2026-11-17,Раздел интеграции.,confirmed_on_official_page
-F05,Предусмотрена интеграция через API.,https://kontur.ru/diadoc,2026-11-17,Описание интеграции и API.,confirmed_on_official_page
-F06,Роуминг предназначен для обмена с клиентами других операторов.,https://kontur.ru/diadoc,2026-11-17,Описание роуминга; не утверждается доступность со всеми операторами.,confirmed_on_official_page
-F07,На странице указан пробный доступ: первые 25 документов на месяц.,https://kontur.ru/diadoc,2026-11-17,Публичное предложение на дату проверки; условия могут измениться.,confirmed_on_official_page
-F08,На странице заявлена поддержка 24/7.,https://kontur.ru/diadoc,2026-11-17,Раздел возможностей.,confirmed_on_official_page
-F09,"Инструкция описывает вход по логину, сертификату, телефону или ссылке.",https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-11-17,Способы входа в описании инструкции.,confirmed_on_official_page
-F10,Для входа сотрудника по ЭП физлица требуется одобрение администратора организации.,https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-11-17,Раздел «Сотрудник»: заявка и открытие доступа.,confirmed_on_official_page
+F01,Диадок предназначен для электронного документооборота с контрагентами.,https://kontur.ru/diadoc,2026-12-12,Описание назначения продукта.,confirmed_on_official_page
+F02,Официальная страница заявляет бесплатные входящие документы.,https://kontur.ru/diadoc,2026-12-12,Условие входящих отдельно от исходящих.,confirmed_on_official_page
+F03,Предлагается веб-версия сервиса.,https://kontur.ru/diadoc,2026-12-12,Раздел способов работы.,confirmed_on_official_page
+F04,"Заявлена интеграция с 1С, SAP, Oracle и MS Dynamics.",https://kontur.ru/diadoc,2026-12-12,Раздел интеграции.,confirmed_on_official_page
+F05,Предусмотрена интеграция через API.,https://kontur.ru/diadoc,2026-12-12,Описание интеграции и API.,confirmed_on_official_page
+F06,Роуминг предназначен для обмена с клиентами других операторов.,https://kontur.ru/diadoc,2026-12-12,Описание роуминга. Не утверждается доступность со всеми операторами.,confirmed_on_official_page
+F07,На странице указан пробный доступ на первые 25 документов на месяц.,https://kontur.ru/diadoc,2026-12-12,Публичное предложение на дату проверки. Условия могут измениться.,confirmed_on_official_page
+F08,На странице заявлена поддержка 24/7.,https://kontur.ru/diadoc,2026-12-12,Раздел возможностей.,confirmed_on_official_page
+F09,"Инструкция описывает вход по логину, сертификату, телефону или ссылке.",https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-12-12,Способы входа в описании инструкции.,confirmed_on_official_page
+F10,Для входа сотрудника по ЭП физлица требуется одобрение администратора организации.,https://kontur.ru/diadoc/how/vxod-v-sistemu-edo-diadok,2026-12-12,В разделе «Сотрудник» описаны подача заявки и предоставление доступа.,confirmed_on_official_page
+F11,Пакет на 250 документов стоит 2 950 ₽ в год.,https://kontur.ru/diadoc/price,2026-12-12,В таблице годовых пакетов приведены объём и цена.,confirmed_on_official_page
+F12,600 документов стоят 6 300 ₽ в год.,https://kontur.ru/diadoc/price,2026-12-12,Строка для 600 документов в год.,confirmed_on_official_page
+F13,Документация API опубликована на developer.kontur.ru.,https://developer.kontur.ru/doc/diadoc-api/index.html,2026-12-12,На странице описан интерфейс обмена документами.,confirmed_on_official_page
+F14,Код оператора Диадока — 2BM.,https://developer.kontur.ru/doc/diadoc-api/http/SearchFnsParticipants,2026-12-12,Префикс участника приведён в документации.,confirmed_on_official_page
+F15,"В Омске есть офис Контура на ул. Красный Путь, 59.",https://kontur.ru/contacts/55/city-6069/76,2026-12-12,Омская карточка офиса подтверждает адрес.,confirmed_on_official_page
+F16,Поддерживается обмен УПД.,https://www.diadoc.ru/edo,2026-12-12,УПД входит в перечень электронных документов.,confirmed_on_official_page
+F17,Продуктовый сайт Диадока — www.diadoc.ru.,https://www.diadoc.ru/,2026-12-12,На портале представлены сервис и варианты обмена.,confirmed_on_official_page
+F18,ЭДО позволяет сократить расходы на печать и пересылку.,https://kontur.ru/diadoc/spravka/37788-zadachi_i_funkcii_elektronnogo_dokumentooborota,2026-12-12,Описаны статьи экономии при отказе от бумаги.,confirmed_on_official_page
+F19,"По сообщению Контура, операторы подтверждают статус раз в два года.",https://kontur.ru/press/news/50809-status_deystvuyushchego_operatora_edo,2026-12-12,В новости указан интервал между подтверждениями статуса.,confirmed_on_official_page
+F20,При обмене в роуминге у абонента Диадока сохраняется цена отправки.,https://kontur.ru/diadoc/roaming,2026-12-12,В разделе стоимости указано равенство тарифов. У другой стороны свои условия.,confirmed_on_official_page
+F21,Аннулирование доставленного документа не отменяет тарификацию.,https://support.kontur.ru/diadoc/48976-tarify,2026-12-12,Расчёт привязан к получению второй стороной.,confirmed_on_official_page
+F22,Модуль позволяет работать с документами внутри 1С.,https://www.diadoc.ru/features,2026-12-12,В блоке интеграции описаны создание и подписание документов.,confirmed_on_official_page
+F23,В карточке оператора можно проверить историю приостановок.,https://www.diadoc.ru/articles/49116-perechen_akkreditovannyx_operatorov_edo,2026-12-12,Указаны сведения о приостановках и исключениях.,confirmed_on_official_page

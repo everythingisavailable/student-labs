@@ -1,51 +1,51 @@
-query_id,system,run,state
-N01,ChatGPT,1,pending
-N02,ChatGPT,1,pending
-N03,ChatGPT,1,pending
-N04,ChatGPT,1,pending
-I01,ChatGPT,1,pending
-I02,ChatGPT,1,pending
-I03,ChatGPT,1,pending
-I04,ChatGPT,1,pending
-C01,ChatGPT,1,pending
-C02,ChatGPT,1,pending
-C03,ChatGPT,1,pending
-C04,ChatGPT,1,pending
-P01,ChatGPT,1,pending
-P02,ChatGPT,1,pending
-P03,ChatGPT,1,pending
-P04,ChatGPT,1,pending
-R01,ChatGPT,1,pending
-R02,ChatGPT,1,pending
-R03,ChatGPT,1,pending
-R04,ChatGPT,1,pending
-N01,ChatGPT,2,pending
-I01,ChatGPT,2,pending
-C01,ChatGPT,2,pending
-P01,ChatGPT,2,pending
-R01,ChatGPT,2,pending
-N01,DeepSeek,1,pending
-N02,DeepSeek,1,pending
-N03,DeepSeek,1,pending
-N04,DeepSeek,1,pending
-I01,DeepSeek,1,pending
-I02,DeepSeek,1,pending
-I03,DeepSeek,1,pending
-I04,DeepSeek,1,pending
-C01,DeepSeek,1,pending
-C02,DeepSeek,1,pending
-C03,DeepSeek,1,pending
-C04,DeepSeek,1,pending
-P01,DeepSeek,1,pending
-P02,DeepSeek,1,pending
-P03,DeepSeek,1,pending
-P04,DeepSeek,1,pending
-R01,DeepSeek,1,pending
-R02,DeepSeek,1,pending
-R03,DeepSeek,1,pending
-R04,DeepSeek,1,pending
-N01,DeepSeek,2,pending
-I01,DeepSeek,2,pending
-C01,DeepSeek,2,pending
-P01,DeepSeek,2,pending
-R01,DeepSeek,2,pending
+code,query_id,system,run,status,collected_at
+AN01,N01,Алиса AI,1,ok,2026-12-12T14:20:26+06:00
+AN02,N02,Алиса AI,1,ok,2026-12-12T14:21:02+06:00
+AN03,N03,Алиса AI,1,ok,2026-12-12T14:21:18+06:00
+AN04,N04,Алиса AI,1,ok,2026-12-12T14:21:29+06:00
+AI01,I01,Алиса AI,1,ok,2026-12-12T14:22:19+06:00
+AI02,I02,Алиса AI,1,unavailable,2026-12-12T14:22:29+06:00
+AI03,I03,Алиса AI,1,ok,2026-12-12T14:22:59+06:00
+AI04,I04,Алиса AI,1,ok,2026-12-12T14:23:11+06:00
+AC01,C01,Алиса AI,1,ok,2026-12-12T14:23:36+06:00
+AC02,C02,Алиса AI,1,ok,2026-12-12T14:23:52+06:00
+AC03,C03,Алиса AI,1,ok,2026-12-12T14:24:15+06:00
+AC04,C04,Алиса AI,1,ok,2026-12-12T14:29:51+06:00
+AP01,P01,Алиса AI,1,ok,2026-12-12T14:30:22+06:00
+AP02,P02,Алиса AI,1,unavailable,2026-12-12T14:30:31+06:00
+AP03,P03,Алиса AI,1,ok,2026-12-12T14:31:11+06:00
+AP04,P04,Алиса AI,1,ok,2026-12-12T14:31:25+06:00
+AR01,R01,Алиса AI,1,ok,2026-12-12T14:32:12+06:00
+AR02,R02,Алиса AI,1,ok,2026-12-12T14:32:38+06:00
+AR03,R03,Алиса AI,1,ok,2026-12-12T14:32:49+06:00
+AR04,R04,Алиса AI,1,ok,2026-12-12T14:33:31+06:00
+AN01b,N01,Алиса AI,2,ok,2026-12-12T14:33:58+06:00
+AI01b,I01,Алиса AI,2,ok,2026-12-12T14:35:09+06:00
+AC01b,C01,Алиса AI,2,ok,2026-12-12T14:35:50+06:00
+AP01b,P01,Алиса AI,2,ok,2026-12-12T14:36:56+06:00
+AR01b,R01,Алиса AI,2,ok,2026-12-12T14:37:05+06:00
+GN01,N01,ChatGPT,1,ok,2026-12-12T14:11:43+06:00
+GN02,N02,ChatGPT,1,ok,2026-12-12T14:13:23+06:00
+GN03,N03,ChatGPT,1,ok,2026-12-12T14:13:37+06:00
+GN04,N04,ChatGPT,1,ok,2026-12-12T14:13:44+06:00
+GI01,I01,ChatGPT,1,ok,2026-12-12T14:14:25+06:00
+GI02,I02,ChatGPT,1,error,2026-12-12T14:19:49+06:00
+GI03,I03,ChatGPT,1,ok,2026-12-12T14:20:27+06:00
+GI04,I04,ChatGPT,1,ok,2026-12-12T14:20:59+06:00
+GC01,C01,ChatGPT,1,ok,2026-12-12T14:21:14+06:00
+GC02,C02,ChatGPT,1,ok,2026-12-12T14:21:26+06:00
+GC03,C03,ChatGPT,1,ok,2026-12-12T14:22:26+06:00
+GC04,C04,ChatGPT,1,ok,2026-12-12T14:22:56+06:00
+GP01,P01,ChatGPT,1,ok,2026-12-12T14:24:09+06:00
+GP02,P02,ChatGPT,1,error,2026-12-12T14:30:20+06:00
+GP03,P03,ChatGPT,1,ok,2026-12-12T14:31:13+06:00
+GP04,P04,ChatGPT,1,ok,2026-12-12T14:31:34+06:00
+GR01,R01,ChatGPT,1,error,2026-12-12T14:32:35+06:00
+GR02,R02,ChatGPT,1,error,2026-12-12T14:33:55+06:00
+GR03,R03,ChatGPT,1,error,2026-12-12T14:35:04+06:00
+GR04,R04,ChatGPT,1,ok,2026-12-12T14:36:53+06:00
+GN01b,N01,ChatGPT,2,ok,2026-12-12T14:37:28+06:00
+GI01b,I01,ChatGPT,2,ok,2026-12-12T14:38:38+06:00
+GC01b,C01,ChatGPT,2,ok,2026-12-12T14:39:05+06:00
+GP01b,P01,ChatGPT,2,ok,2026-12-12T14:39:55+06:00
+GR01b,R01,ChatGPT,2,ok,2026-12-12T14:42:01+06:00

@@ -1,12 +1,23 @@
-test_all_unavailable (__main__.AuditTests.test_all_unavailable) ... ok
-test_duplicate (__main__.AuditTests.test_duplicate) ... ok
-test_empty_dataset_is_not_zero_percent (__main__.AuditTests.test_empty_dataset_is_not_zero_percent) ... ok
-test_example_two_totals (__main__.AuditTests.test_example_two_totals) ... ok
-test_missing_query_id (__main__.AuditTests.test_missing_query_id) ... ok
-test_repeat_is_separate (__main__.AuditTests.test_repeat_is_separate) ... ok
-test_unavailable_denominator (__main__.AuditTests.test_unavailable_denominator) ... ok
+$ python scripts/geo_audit.py data/responses.csv results/summary.csv
+{'system': 'ChatGPT', 'phase': 'основной', 'segment': 'ИТОГО', 'attempts': 20, 'successful': 15, 'mentions': 12, 'owned_citations': 7, 'claims': 31, 'claims_true': 31, 'claims_false': 0, 'claims_unknown': 0, 'mention_rate_pct': 80.0, 'owned_citation_rate_pct': 46.7, 'verified_claims_pct': 100.0, 'false_claims_pct': 0.0, 'completion_pct': 75.0}
+{'system': 'ChatGPT', 'phase': 'повтор', 'segment': 'ИТОГО', 'attempts': 5, 'successful': 5, 'mentions': 5, 'owned_citations': 3, 'claims': 9, 'claims_true': 9, 'claims_false': 0, 'claims_unknown': 0, 'mention_rate_pct': 100.0, 'owned_citation_rate_pct': 60.0, 'verified_claims_pct': 100.0, 'false_claims_pct': 0.0, 'completion_pct': 100.0}
+{'system': 'Алиса AI', 'phase': 'основной', 'segment': 'ИТОГО', 'attempts': 20, 'successful': 18, 'mentions': 15, 'owned_citations': 6, 'claims': 42, 'claims_true': 32, 'claims_false': 1, 'claims_unknown': 9, 'mention_rate_pct': 83.3, 'owned_citation_rate_pct': 33.3, 'verified_claims_pct': 76.2, 'false_claims_pct': 2.4, 'completion_pct': 90.0}
+{'system': 'Алиса AI', 'phase': 'повтор', 'segment': 'ИТОГО', 'attempts': 5, 'successful': 5, 'mentions': 5, 'owned_citations': 3, 'claims': 12, 'claims_true': 9, 'claims_false': 0, 'claims_unknown': 3, 'mention_rate_pct': 100.0, 'owned_citation_rate_pct': 60.0, 'verified_claims_pct': 75.0, 'false_claims_pct': 0.0, 'completion_pct': 100.0}
+
+$ python -m unittest discover -s tests -v
+test_claims_and_citations (test_experiment.ExperimentTests.test_claims_and_citations) ... ok
+test_example_cli (test_experiment.ExperimentTests.test_example_cli) ... ok
+test_queries_and_files (test_experiment.ExperimentTests.test_queries_and_files) ... ok
+test_summary (test_experiment.ExperimentTests.test_summary) ... ok
+test_all_unavailable (test_geo_audit.AuditTests.test_all_unavailable) ... ok
+test_duplicate (test_geo_audit.AuditTests.test_duplicate) ... ok
+test_empty_dataset_is_not_zero_percent (test_geo_audit.AuditTests.test_empty_dataset_is_not_zero_percent) ... ok
+test_example_two_totals (test_geo_audit.AuditTests.test_example_two_totals) ... ok
+test_missing_query_id (test_geo_audit.AuditTests.test_missing_query_id) ... ok
+test_repeat_is_separate (test_geo_audit.AuditTests.test_repeat_is_separate) ... ok
+test_unavailable_denominator (test_geo_audit.AuditTests.test_unavailable_denominator) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.054s
+Ran 11 tests in 0.064s
 
 OK
