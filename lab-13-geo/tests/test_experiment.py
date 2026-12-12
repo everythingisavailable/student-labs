@@ -64,6 +64,19 @@ class ExperimentTests(unittest.TestCase):
             else:
                 self.assertFalse(row['owned_url'])
 
+    def test_recheck(self):
+        primary = {r['code']: r for r in read_rows(ROOT/'data/responses.csv') if r['status']=='ok'}
+        reviewed = load(ROOT/'data/recheck.csv')
+        self.assertEqual(len(reviewed), len({r['code'] for r in reviewed}))
+        self.assertGreaterEqual(10 * len(reviewed), len(primary))
+        for row in reviewed:
+            original = primary[row['code']]
+            for name in (*REQUIRED[5:], 'owned_url', 'answer_file'):
+                self.assertEqual(row[name], original[name], (row['code'],name))
+            self.assertTrue(row['reason'] and row['resolution'] and row['checked_at'])
+            if row['brand_cited']=='1':
+                self.assertIn(row['owned_url'], original['source_urls'].split(' | '))
+
     def test_summary(self):
         calculated = calculate(read_rows(ROOT/'data/responses.csv'))
         self.assertEqual([{k:str(v) for k,v in row.items()} for row in calculated],
