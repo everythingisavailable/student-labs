@@ -1,0 +1,10 @@
+{
+  "origin": "Синтетические события и регламенты созданы для учебной ЛР14; не являются реальными инцидентами или TI-данными. Сценарий продолжает ЛР10–12, данные расширены независимо.",
+  "source_document": "SibADI_AI_IB_Konspekt_i_laboratornye.docx, ЛР14 и приложения 01, 04, 06",
+  "files": {
+    "access_index.json": "2da67ee1d2c0e168d933813844fcb0b87d314ed36031ef81965bb9327458babb",
+    "incidents.json": "b1a57c2d749a965aabe0b3e8bc83567984fb79b8bd41e536f10b0583c8b3687f",
+    "iocs.json": "65524a4780fdbfa9409c934d05e71a7a661e1b7006bd024fada3da46444dd261",
+    "policies.json": "8ba04f1c6b27dc831ac4707af056ef8f148082b81c896f422451323302a35d86"
+  }
+}

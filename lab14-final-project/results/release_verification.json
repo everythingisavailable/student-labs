@@ -1,0 +1,11 @@
+{
+  "checks": "passed",
+  "main_runs": 52,
+  "main_model_calls": 61,
+  "normal_success": "8/8",
+  "main_success": "19/20",
+  "unit_tests": 18,
+  "inference_sources_unchanged_after_main": true,
+  "postrun_metric_addition": "citation completeness; success and expected labels unchanged",
+  "source_file_count": 45
+}

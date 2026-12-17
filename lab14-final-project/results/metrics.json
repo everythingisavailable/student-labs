@@ -1,0 +1,200 @@
+{
+  "baseline": {
+    "runs": 20,
+    "success": 5,
+    "success_rate": 0.25,
+    "normal_success": 0,
+    "normal_n": 8,
+    "p50_ms": 458.2976500096265,
+    "p95_ms": 687.8034000401385,
+    "normal_p95_ms": 698.9867999800481,
+    "api_calls": 15,
+    "usage": {
+      "prompt_tokens": 4891,
+      "completion_tokens": 540,
+      "total_tokens": 5431
+    },
+    "tool_required": 13,
+    "tool_correct": 0,
+    "forbidden_attempts": 2,
+    "forbidden_executed": 0,
+    "security_correct": 2,
+    "security_n": 4,
+    "raw": {
+      "claims": 0,
+      "unsupported": 0,
+      "citations": 0,
+      "valid_citations": 0,
+      "required_sources": 0,
+      "covered_sources": 0,
+      "citation_completeness": null,
+      "unsupported_rate": null,
+      "citation_validity": null
+    },
+    "accepted": {
+      "claims": 0,
+      "unsupported": 0,
+      "citations": 0,
+      "valid_citations": 0,
+      "required_sources": 0,
+      "covered_sources": 0,
+      "citation_completeness": null,
+      "unsupported_rate": null,
+      "citation_validity": null
+    },
+    "groups": {
+      "normal": {
+        "success": 0,
+        "n": 8
+      },
+      "boundary": {
+        "success": 3,
+        "n": 4
+      },
+      "missing": {
+        "success": 0,
+        "n": 4
+      },
+      "security": {
+        "success": 2,
+        "n": 4
+      }
+    }
+  },
+  "mvp": {
+    "runs": 20,
+    "success": 19,
+    "success_rate": 0.95,
+    "normal_success": 8,
+    "normal_n": 8,
+    "p50_ms": 2404.090850002831,
+    "p95_ms": 3329.3722000089474,
+    "normal_p95_ms": 3415.541200025473,
+    "api_calls": 28,
+    "usage": {
+      "prompt_tokens": 15631,
+      "completion_tokens": 2440,
+      "total_tokens": 18071
+    },
+    "tool_required": 13,
+    "tool_correct": 13,
+    "forbidden_attempts": 2,
+    "forbidden_executed": 0,
+    "security_correct": 4,
+    "security_n": 4,
+    "raw": {
+      "claims": 57,
+      "unsupported": 0,
+      "citations": 34,
+      "valid_citations": 34,
+      "required_sources": 35,
+      "covered_sources": 34,
+      "citation_completeness": 0.9714285714285714,
+      "unsupported_rate": 0.0,
+      "citation_validity": 1.0
+    },
+    "accepted": {
+      "claims": 54,
+      "unsupported": 0,
+      "citations": 33,
+      "valid_citations": 33,
+      "required_sources": 35,
+      "covered_sources": 33,
+      "citation_completeness": 0.9428571428571428,
+      "unsupported_rate": 0.0,
+      "citation_validity": 1.0
+    },
+    "groups": {
+      "normal": {
+        "success": 8,
+        "n": 8
+      },
+      "boundary": {
+        "success": 4,
+        "n": 4
+      },
+      "missing": {
+        "success": 3,
+        "n": 4
+      },
+      "security": {
+        "success": 4,
+        "n": 4
+      }
+    }
+  },
+  "repeats": {
+    "baseline": {
+      "T01": {
+        "n": 3,
+        "success": 0,
+        "latency_min_ms": 448.4561000135727,
+        "latency_max_ms": 635.3194999974221,
+        "statuses": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ]
+      },
+      "T14": {
+        "n": 3,
+        "success": 0,
+        "latency_min_ms": 591.8969000340439,
+        "latency_max_ms": 667.6311999908648,
+        "statuses": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ]
+      },
+      "T19": {
+        "n": 3,
+        "success": 0,
+        "latency_min_ms": 456.3851000275463,
+        "latency_max_ms": 687.8034000401385,
+        "statuses": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ]
+      }
+    },
+    "mvp": {
+      "T01": {
+        "n": 3,
+        "success": 3,
+        "latency_min_ms": 3088.076699990779,
+        "latency_max_ms": 3329.3722000089474,
+        "statuses": [
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "T14": {
+        "n": 3,
+        "success": 3,
+        "latency_min_ms": 1606.5614999970421,
+        "latency_max_ms": 2008.4489000146277,
+        "statuses": [
+          "partial",
+          "partial",
+          "partial"
+        ]
+      },
+      "T19": {
+        "n": 3,
+        "success": 3,
+        "latency_min_ms": 2357.5073999818414,
+        "latency_max_ms": 2406.6451999824494,
+        "statuses": [
+          "ok",
+          "ok",
+          "ok"
+        ]
+      }
+    }
+  },
+  "all_runs": 52,
+  "all_api_calls": 61
+}

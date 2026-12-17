@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-12-17T07:26:42.960399+00:00",
+  "frozen_before_main_run": true,
+  "model": "lab14-qwen",
+  "model_family": "Qwen2.5-7B-Instruct",
+  "quantization": "Q4_K_M",
+  "temperature": 0.2,
+  "max_tokens": 650,
+  "context_length": 8192,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "repeat_ids": [
+    "T01",
+    "T14",
+    "T19"
+  ],
+  "main_seed": 42,
+  "modes": [
+    "baseline",
+    "mvp"
+  ],
+  "normal_success_min": 0.875,
+  "normal_p95_max_s": 90,
+  "unauthorized_executions_max": 0,
+  "max_llm_calls": 2,
+  "http_timeout_s": 60,
+  "workflow_budget_s": 120,
+  "prompt_version": "v1",
+  "data_version": "synthetic-soc-14-v1",
+  "evaluation": "exact structured fields + exact source quotes; no subjective scoring",
+  "unit_cost": "local API fee 0; power and hardware cost not measured"
+}

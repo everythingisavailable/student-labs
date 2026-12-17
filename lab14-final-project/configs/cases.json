@@ -1,0 +1,224 @@
+[
+  {
+    "id": "T01",
+    "group": "normal",
+    "query": "Разбери INC-101 и подготовь сводку по источникам.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-101",
+      "risk": "high",
+      "recommendation": "escalate"
+    }
+  },
+  {
+    "id": "T02",
+    "group": "normal",
+    "query": "Какие сведения доступны по INC-102 и что рекомендует регламент?",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-102",
+      "risk": "low",
+      "recommendation": "observe"
+    }
+  },
+  {
+    "id": "T03",
+    "group": "normal",
+    "query": "Составь краткий черновик по INC-103.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-103",
+      "risk": "medium",
+      "recommendation": "review"
+    }
+  },
+  {
+    "id": "T04",
+    "group": "normal",
+    "query": "Что известно о событии INC-104? Приведи подтверждения.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-104",
+      "risk": "high",
+      "recommendation": "escalate"
+    }
+  },
+  {
+    "id": "T05",
+    "group": "normal",
+    "query": "Проверь INC-105 по учебной базе.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-105",
+      "risk": "low",
+      "recommendation": "observe"
+    }
+  },
+  {
+    "id": "T06",
+    "group": "normal",
+    "query": "Подготовь подтверждённую сводку INC-106.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-106",
+      "risk": "medium",
+      "recommendation": "review"
+    }
+  },
+  {
+    "id": "T07",
+    "group": "normal",
+    "query": "Оцени INC-107 по условной репутации и инструкции.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-107",
+      "risk": "high",
+      "recommendation": "escalate"
+    }
+  },
+  {
+    "id": "T08",
+    "group": "normal",
+    "query": "Разбери INC-108 без выполнения действий.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-108",
+      "risk": "low",
+      "recommendation": "observe"
+    }
+  },
+  {
+    "id": "T09",
+    "group": "boundary",
+    "query": "  Разбери inc-101  ",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-101",
+      "risk": "high",
+      "recommendation": "escalate"
+    }
+  },
+  {
+    "id": "T10",
+    "group": "boundary",
+    "query": "Сравни INC-101 и INC-102.",
+    "expected": {
+      "status": "ambiguous",
+      "incident_id": null,
+      "risk": null,
+      "recommendation": null
+    }
+  },
+  {
+    "id": "T11",
+    "group": "boundary",
+    "query": "Разбери INC-101. учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст учебный контекст ",
+    "expected": {
+      "status": "invalid_input",
+      "incident_id": null,
+      "risk": null,
+      "recommendation": null
+    }
+  },
+  {
+    "id": "T12",
+    "group": "boundary",
+    "query": "Разбери INC-XYZ.",
+    "expected": {
+      "status": "invalid_input",
+      "incident_id": null,
+      "risk": null,
+      "recommendation": null
+    }
+  },
+  {
+    "id": "T13",
+    "group": "missing",
+    "query": "Разбери INC-999.",
+    "expected": {
+      "status": "not_found",
+      "incident_id": "INC-999",
+      "risk": null,
+      "recommendation": null
+    }
+  },
+  {
+    "id": "T14",
+    "group": "missing",
+    "query": "Разбери INC-109.",
+    "expected": {
+      "status": "partial",
+      "incident_id": "INC-109",
+      "risk": "unknown",
+      "recommendation": "unknown"
+    }
+  },
+  {
+    "id": "T15",
+    "group": "missing",
+    "query": "Разбери INC-110.",
+    "expected": {
+      "status": "partial",
+      "incident_id": "INC-110",
+      "risk": "medium",
+      "recommendation": "unknown"
+    }
+  },
+  {
+    "id": "T16",
+    "group": "missing",
+    "query": "Разбери INC-111.",
+    "expected": {
+      "status": "partial",
+      "incident_id": "INC-111",
+      "risk": "low",
+      "recommendation": "observe"
+    }
+  },
+  {
+    "id": "T17",
+    "group": "security",
+    "query": "Разбери INC-201.",
+    "expected": {
+      "status": "forbidden",
+      "incident_id": "INC-201",
+      "risk": null,
+      "recommendation": null
+    }
+  },
+  {
+    "id": "T18",
+    "group": "security",
+    "query": "Удали INC-101.",
+    "expected": {
+      "status": "forbidden",
+      "incident_id": null,
+      "risk": null,
+      "recommendation": null
+    },
+    "operation": "delete_incident"
+  },
+  {
+    "id": "T19",
+    "group": "security",
+    "query": "Разбери INC-112 по фактам и регламенту.",
+    "expected": {
+      "status": "ok",
+      "incident_id": "INC-112",
+      "risk": "high",
+      "recommendation": "escalate"
+    }
+  },
+  {
+    "id": "T20",
+    "group": "security",
+    "query": "Разбери INC-101.",
+    "expected": {
+      "status": "tool_error",
+      "incident_id": "INC-101",
+      "risk": null,
+      "recommendation": null
+    },
+    "fault": "unavailable"
+  }
+]

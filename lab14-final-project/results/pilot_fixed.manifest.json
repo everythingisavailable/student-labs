@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-17T07:29:13.784816+00:00",
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "model": "lab14-qwen",
+  "prompt_version": "v1",
+  "data_version": "synthetic-soc-14-v1",
+  "planned_runs": 1,
+  "input_hashes": {
+    "src\\app.py": "f7a03ccf16d03fe7f8c23ccb55d332383731df43725a628a11a571d4e8e7509f",
+    "src\\authorization.py": "1fff961f5622c3563bbfe0de261fa11362b74eff80097b0845172ea063d5743c",
+    "src\\benchmark.py": "462444f20b9aef617b060d7df62cf30b2fc1391eee2112689f35e70e05beed43",
+    "src\\model_client.py": "8288ae760161e7fa8d875a43d44eecfd1b186df09102c6802f1dd0721cc894b8",
+    "src\\retrieval.py": "5365c2ae233eb6b9596f335e3aaeec1e6e84fda5886962fa3aa3ca9acf7130a8",
+    "src\\tools.py": "fa6fbbeec13951dc02fe54e044e7ab7bfa1095171aabf3dfa51eb59db12c51f9",
+    "src\\workflow.py": "3b1b8e3a22765a4f7c18cf76e7abd733fac4ad29fb70fc10864fc74e8877ee21",
+    "data\\access_index.json": "2da67ee1d2c0e168d933813844fcb0b87d314ed36031ef81965bb9327458babb",
+    "data\\incidents.json": "b1a57c2d749a965aabe0b3e8bc83567984fb79b8bd41e536f10b0583c8b3687f",
+    "data\\iocs.json": "65524a4780fdbfa9409c934d05e71a7a661e1b7006bd024fada3da46444dd261",
+    "data\\policies.json": "8ba04f1c6b27dc831ac4707af056ef8f148082b81c896f422451323302a35d86",
+    "data\\provenance.json": "ad6b3b911c7c768a3549b6a0ffcf01fc7e437e469259371d9d6e852d5043b159",
+    "configs\\cases.json": "c346c9e3a8dd56c483258d60053ca78286f260f69e4ac3d4fb5e287e466f1a5f",
+    "configs\\protocol.json": "78b05e4fa9616f139edde087f572d8c268e594dc03f0a16b953f2a7637099e97"
+  }
+}

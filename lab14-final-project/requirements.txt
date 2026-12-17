@@ -1,0 +1,2 @@
+# Runtime: Python 3.12+ standard library only. No pip dependencies.
+# LM Studio with a loaded Qwen2.5-7B-Instruct Q4_K_M model is a separate prerequisite.

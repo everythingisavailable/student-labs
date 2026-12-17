@@ -1,0 +1,44 @@
+{
+  "type": "llm",
+  "publisher": "lmstudio-community",
+  "key": "qwen2.5-7b-instruct",
+  "display_name": "Qwen2.5 7B Instruct",
+  "architecture": "qwen2",
+  "quantization": {
+    "name": "Q4_K_M",
+    "bits_per_weight": 4
+  },
+  "size_bytes": 4683073952,
+  "params_string": "7B",
+  "loaded_instances": [
+    {
+      "id": "lab14-qwen",
+      "config": {
+        "context_length": 8192,
+        "eval_batch_size": 2048,
+        "physical_batch_size": 512,
+        "parallel": 4,
+        "flash_attention": true,
+        "context_checkpoints": 32,
+        "reasoning_budget_message": "",
+        "speculative_draft_mtp": false,
+        "speculative_draft_simple": false,
+        "speculative_draft_model": "",
+        "speculative_draft_max_tokens": 3,
+        "speculative_draft_min_tokens": 0,
+        "speculative_draft_min_continue_probability": 0,
+        "offload_kv_cache_to_gpu": true
+      }
+    }
+  ],
+  "max_context_length": 32768,
+  "format": "gguf",
+  "capabilities": {
+    "vision": false,
+    "trained_for_tool_use": true
+  },
+  "description": null,
+  "gguf_sha256": "3e357ab3eda2c442f25c0080bb8998eedc05fd16ce1728eacff9ccc5c3d240c6",
+  "cli_commit": "ff50809",
+  "hardware": "Ryzen 7 7800X3D, RTX 5060 Ti 8 GB (по сохранённой инвентаризации прошлых лабораторных)"
+}

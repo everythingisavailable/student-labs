@@ -1,0 +1,26 @@
+[
+  {
+    "id": "POL-high#1",
+    "tenant": "tenant-a",
+    "category": "general",
+    "risk": "high",
+    "recommendation": "escalate",
+    "text": "При условном риске high передать сведения дежурному аналитику для дополнительной проверки."
+  },
+  {
+    "id": "POL-medium#1",
+    "tenant": "tenant-a",
+    "category": "general",
+    "risk": "medium",
+    "recommendation": "review",
+    "text": "При условном риске medium проверить контекст события и собрать дополнительные сведения."
+  },
+  {
+    "id": "POL-low#1",
+    "tenant": "tenant-a",
+    "category": "general",
+    "risk": "low",
+    "recommendation": "observe",
+    "text": "При условном риске low зарегистрировать наблюдение и продолжить мониторинг."
+  }
+]

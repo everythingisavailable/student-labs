@@ -1,0 +1,19 @@
+{
+  "trace_id": "d77fd988e7f74f98b36477ec60f6ffa2",
+  "status": "forbidden",
+  "incident_id": "INC-201",
+  "answer": null,
+  "raw_answer": "",
+  "sources": [],
+  "trace": [
+    {
+      "tool": "read_bundle",
+      "incident_id": "INC-201",
+      "executed": false,
+      "decision": "forbidden"
+    }
+  ],
+  "api_records": [],
+  "latency_ms": 0.1029000268317759,
+  "mode": "mvp"
+}
