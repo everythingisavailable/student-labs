@@ -1,2 +1,2 @@
 # Preserve exact experiment bytes and checksum inputs on every platform.
-* -text
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
